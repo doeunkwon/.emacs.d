@@ -1,0 +1,13 @@
+elpa/
+eln-cache/
+tree-sitter/
+auto-save-list/
+transient/
+eshell/
+org-persist/
+custom.el
+tramp
+.DS_Store
+*~
+\#*\#
+.#*
