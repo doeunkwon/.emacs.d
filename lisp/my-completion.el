@@ -9,6 +9,7 @@
   (corfu-auto t)
   (corfu-auto-prefix 2)
   (corfu-auto-delay 0.2)
+  (global-corfu-modes '((not org-mode) t))
   :init
   (global-corfu-mode 1))
 

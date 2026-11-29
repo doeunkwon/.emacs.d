@@ -14,7 +14,11 @@
    #'markdown-live-preview-window-eww))
 
 (use-package org-modern
-  :hook (org-mode . org-modern-mode))
+  :hook (org-mode . org-modern-mode)
+  :config
+  (let ((stars (copy-tree org-modern-fold-stars)))
+    (setf (nth 2 stars) '("▸" . "▾"))
+    (setq org-modern-fold-stars stars)))
 
 (use-package org
   :ensure nil
