@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 ;; Line numbers in programming buffers
 (add-hook 'prog-mode-hook #'display-line-numbers-mode)
 (add-hook 'diff-mode-hook #'display-line-numbers-mode)

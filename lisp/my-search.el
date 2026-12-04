@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 ;; Consult - enhanced search and navigation
 (use-package consult
   :bind

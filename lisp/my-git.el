@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 ;; Magit - Git interface
 (use-package magit
   :bind

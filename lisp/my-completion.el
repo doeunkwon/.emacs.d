@@ -1,4 +1,6 @@
-;; Vertico - vertical minibuffer completion
+;; -*- lexical-binding: t; -*-
+
+;; Vertico - vertical minibuffer completion  
 (use-package vertico
   :init
   (vertico-mode 1))
@@ -12,12 +14,5 @@
   (global-corfu-modes '((not org-mode) t))
   :init
   (global-corfu-mode 1))
-
-;; Corfu Terminal - terminal popup support
-(use-package corfu-terminal
-  :after corfu
-  :config
-  (unless (display-graphic-p)
-    (corfu-terminal-mode 1)))
 
 (provide 'my-completion)

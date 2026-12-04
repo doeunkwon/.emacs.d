@@ -1,7 +1,9 @@
+;; -*- lexical-binding: t; -*-
+
 ;; Configure Tree-sitter grammar sources
 (setq treesit-language-source-alist
       '((typescript "https://github.com/tree-sitter/tree-sitter-typescript" "master" "typescript/src")
-        (tsx "https://github.com/tree-sitter/tree-sitter-typescript" "master" "tsx/src")
+        (tsx "https://github.com/tree-sitter/tree-sitter-typescript" "master" "tsx/src")))
 
 ;; Automatically install grammars if missing
 (dolist (lang '(typescript tsx))

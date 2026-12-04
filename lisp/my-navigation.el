@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 ;; Which-key - discover keyboard shortcuts
 (use-package which-key
   :init

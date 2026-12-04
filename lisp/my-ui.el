@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 ;; Dark theme
 (load-theme 'modus-vivendi-tinted t)
 
@@ -11,5 +13,9 @@
 (set-face-attribute 'default nil
                     :family "JetBrains Mono"
                     :height 120)
+
+;; Remove splash screen
+(setq inhibit-startup-screen t        ; no splash screen
+      initial-scratch-message nil)    ; empty *scratch*
 
 (provide 'my-ui)

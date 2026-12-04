@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 ;; Vterm - terminal emulator
 (use-package vterm
   :commands vterm
